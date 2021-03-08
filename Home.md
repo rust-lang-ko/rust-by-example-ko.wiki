@@ -33,3 +33,10 @@ Issues 에 "OOO파일을 작업하겠습니다" 라고 올려주시고, 댓글�
 
 그리고, 가급적 KIGO 의 스타일 가이드를 따르려 했습니다.
 * https://www.facebook.com/groups/kigostyleguide/permalink/930262127127479/
+
+스타일 가이드에는 
+* `1It cancels the selected items on the online store.` 를 번역할 때,
+* `온라인 상점에서 선택한 항목의 취소를 수행합니다.` 보다는 
+* `온라인 상점에서 선택 항목을 취소합니다.` 로 한다
+
+는 식으로 상세한 설명이 있습니다.
